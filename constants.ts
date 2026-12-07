@@ -53,15 +53,15 @@ export const PUBLICATIONS: Publication[] = [
   },
   {
     id: "p1",
-    title: "Accelerating Social Science Research via Agentic Hypothesization and Experimentation",
+    title: "ExperiGen: Agentic Hypothesis Discovery from Observational Data",
     authors: ["JS Gupta*", "Harini SI*", "SK Singh*", "SM Tawseeq*", "YK Singla", "D Doermann", "RR Shah", "B Krishnamurthy"],
     venue: "NeurIPS 2026 (Spotlight)",
     year: 2026,
     description: "A framework for end-to-end hypothesis discovery that uses a generator–experimenter loop inspired by Bayesian optimization to propose and validate hypotheses, significantly outperforming prior methods.",
     tags: ["Hypothesis Discovery", "Social Science"],
     links: [
-      { label: "PDF", url: "https://arxiv.org/pdf/2602.07983", type: "pdf" },
-      { label: "Code", url: "#", type: "code" },
+      { label: "PDF", url: "https://openreview.net/pdf?id=mHGzwFfdQI", type: "pdf" },
+      { label: "Code", url: "https://github.com/someshsingh22/experigen", type: "code" },
       { label: "Project Page", url: "https://behavior-in-the-wild.github.io/experigen.html", type: "website" },
     ]
   }
